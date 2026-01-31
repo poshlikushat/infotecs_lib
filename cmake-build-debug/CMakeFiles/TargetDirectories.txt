@@ -1,0 +1,3 @@
+/Users/kuimovmihail/Documents/GitHub/infotecs_lib/cmake-build-debug/CMakeFiles/infotecs_lib.dir
+/Users/kuimovmihail/Documents/GitHub/infotecs_lib/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/kuimovmihail/Documents/GitHub/infotecs_lib/cmake-build-debug/CMakeFiles/rebuild_cache.dir
